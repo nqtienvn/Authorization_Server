@@ -69,6 +69,7 @@ public class AuthorizationConfig {
                         //do khong can code khong can user login
                         .authorizationGrantType(AuthorizationGrantType.CLIENT_CREDENTIALS)
                         //cau hinh cach gui client_id va client secret de xac thuc
+                        //tien
                         //gui trong body cua request post
                         .clientAuthenticationMethod(ClientAuthenticationMethod.CLIENT_SECRET_POST)
                         .build();
