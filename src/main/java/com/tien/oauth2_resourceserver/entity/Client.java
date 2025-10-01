@@ -21,4 +21,5 @@ public class Client {
     String clientId;    //id cua app
     String clientSecret; //ma dinh danh, cccd
     String scope; //vai tro
+    String redirectUrl;
 }
