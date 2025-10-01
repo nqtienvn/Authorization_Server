@@ -111,6 +111,7 @@ public class AuthorizationConfig {
                         //dung cho ung dung ma khong co nguoi dung tham gia
                         //do khong can code khong can user login
                         .authorizationGrantType(AuthorizationGrantType.AUTHORIZATION_CODE)
+                        .authorizationGrantType(AuthorizationGrantType.REFRESH_TOKEN)
                         .redirectUri(clientInDb.getRedirectUrl())
                         //cau hinh cach gui client_id va client secret de xac thuc
                         //tien

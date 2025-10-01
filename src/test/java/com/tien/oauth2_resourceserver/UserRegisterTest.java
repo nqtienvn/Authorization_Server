@@ -16,7 +16,6 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 @DataJpaTest
 @AutoConfigureTestDatabase(replace =  AutoConfigureTestDatabase.Replace.NONE)
-@Rollback(value = false)
 public class UserRegisterTest {
     @Autowired
     private UserRepository userRepository;
