@@ -25,10 +25,10 @@ public class ClientRepositoryTests {
     @Test
     public void testAddClient() {
         Client newClient = new Client();
-        newClient.setClientId("client-2");
+        newClient.setClientId("client");
         newClient.setClientName("tien2");
         PasswordEncoder encoder = new BCryptPasswordEncoder();
-        newClient.setClientSecret(encoder.encode("secret"));
+        newClient.setClientSecret(encoder.encode("123"));
         newClient.setScope("write");
         Client savedClient = clientRepository.save(newClient);
         //ddaay la kiem tra test
